@@ -25,6 +25,11 @@ The steps are identical to those explained for end-users [here](https://github.c
 Steps 3 and 4 are repeated for each individual nodes that create spawned to participate in the network.
 
 ### Additional notes
+
+#### Waiting confirmations
+  tezos-client wait for oo947Fbk7vo4HqKYTZLCXa5j7uG94wbnRjVYC2ukduMdZFr9Cnd to be included --confirmations 5 --branch BLd9DyeZfLKaLikLL44HhDCwWJDc1mQ1SD5LZAuQcdMEUwtru2T
+
+#### Test networks
 `consensus.mligo` can be very conveniently originated using [the LIGO IDE](https://ide.ligolang.org/p/-x6CdYJ5tIEaVzD9lGYsaA). However, at the time of writing, it deploys only Florencenet and it could be difficult to find a public Florencenet running. One could either,
 
 1. Run `tezos-node` locally with florencenet
