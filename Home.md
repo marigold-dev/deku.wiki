@@ -7,7 +7,7 @@ This page is a overview of the project for those interested in the development o
 We use [`esy`](https://esy.sh/) for managing both OCaml dependencies and Javascript dependencies (JS scripts for convenient mainchain interaction)
 
 ### Syntax 
-We use [Reason](https://reasonml.github.io/) syntax, but snake case of naming the variables.
+We use [Reason](https://reasonml.github.io/) syntax, but snake case for naming the variables.
 
 ### Build tools
 We use Dune to build the OCaml/Reason dependencies, and webpack to build JS bundles.
