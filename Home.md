@@ -19,7 +19,7 @@ The repo [also contains](https://github.com/marigold-dev/sidechain#tmuxinator-op
 The steps are identical to those explained for end-users [here](https://github.com/marigold-dev/sidechain#running-a-sidechain). Underneath, 
 1. Identities are generated
 2. They are registered on the mainchain first by originating [`consensus.mligo`](https://github.com/marigold-dev/sidechain/blob/main/tezos_interop/consensus.mligo)
-3. A setup command, `esy x sidecli setup-node`, creates all the necessary config and data in a folder
+3. A series of setup commands create all the necessary config and data in a folder
 4. Run the node command, `esy x http_server /path/to/data/folder`
 
 Steps 3 and 4 are repeated for each individual nodes that create spawned to participate in the network.
